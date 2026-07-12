@@ -1,0 +1,20 @@
+# Environment
+.env
+.venv/
+venv/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+# Week 2 local artefacts (must never be committed)
+chroma_db/
+chat_history.db
+*.sqlite
+*.sqlite3
+# IDE
+.vscode/
+.idea/
+.DS_Store
